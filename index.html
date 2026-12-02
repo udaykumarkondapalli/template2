@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        body {
+            margin: 0%;
+            font-family: sans-serif;
+        }
+
+        .about h1 {
+            margin: 0%;
+        }
+
+        .Navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            color: aliceblue;
+
+
+        }
+
+        .user-info {
+            display: flex;
+        }
+
+        .user-info img {
+
+            width: 70px;
+            height: 70px;
+        }
+
+        .title {
+            line-height: 0.4;
+        }
+
+        .nav-links {
+            width: 50%;
+            display: flex;
+            justify-content: space-evenly;
+
+        }
+
+        .nav-links a {
+            color: aliceblue;
+            text-decoration: none;
+        }
+
+        .about-container {
+            background-color: rgba(0, 0, 0, 0.619);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3% 5%;
+        }
+
+        .about h1 {
+            font-size: 3 rem;
+        }
+
+        .btn-group button {
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+
+        .btn-group a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .project-container {
+            background-color: black;
+            color: white;
+
+            padding: 3% 5%;
+        }
+
+        .project-container h1,
+        .education-container h1 {
+            margin: 0px;
+            text-align: center;
+
+        }
+
+        .card img {
+            width: 250px;
+            height: 250px;
+            display: block;
+            margin: auto;
+        }
+
+        .card-parent {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+
+        }
+
+        .card {
+            padding: 20px;
+            border: 1px solid white;
+        }
+
+        .card p {
+            color: grey
+        }
+
+        .card button {
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+
+        .card a {
+            color: green;
+            text-decoration: none;
+        }
+
+        .btn-group button :hover {
+            background-color: green;
+            border: none;
+        }
+
+        .education-container {
+            background-color: rgba(0, 0, 0, 0.737);
+            color: white;
+            padding: 3% 5%;
+        }
+
+        .education-container table,
+        .education-container th,
+        .education-container td,
+        .education-container tr {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .education-container table {
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .education-container th {
+            background-color: green;
+        }
+
+        .achivements-contact-container {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: black;
+            color: grey;
+            padding: 3% 5%;
+            line-height: 2;
+        }
+
+        .achievements-container,
+        .contact-container {
+            width: 40%;
+        }
+
+        .achivements-contact-container h1 {
+            margin: 0px;
+            color: white;
+        }
+
+        .achievements-container ul {
+            margin: 0px;
+            padding: 0px;
+            list-style-type: none;
+        }
+
+        .achivements-contact-container i {
+            color: green;
+
+        }
+
+        .achievements-container {
+            border-width: thin;
+            border-right-style: solid;
+        }
+
+        .contact-container a {
+            color: gray;
+        }
+
+        .box-container {
+            display: flex;
+            gap: 10px;
+                    background-color: rgba(0, 0, 0, 0.737);
+            color: white;
+            padding: 3% 5%;
+
+        }
+
+        .main-container h1 {
+            margin: 0px;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.737);
+            color: white;
+            padding: 10px 0px;
+        }
+
+        .box i {
+            width: 50%;
+            text-align: center;
+            padding: 20px;
+            color: green;
+            font-size: 30px;
+        }
+
+        .box {
+            width: 30%;
+           
+            border: 1px solid white;
+            padding: 20px 0px;
+            border-radius: 10px;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.737);
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="Navigation">
+        <div class="user-info">
+            <div>
+                <img src="https://www.placements.codegnan.com/codegnan-logo/circle-logo.webp" alt="login_image">
+            </div>
+            <div class="title">
+                <h1>Web page</h1>
+                <p>python developer</p>
+            </div>
+        </div>
+
+
+        <div class="nav-links">
+            <a href="">about</a>
+            <a href="">achievement</a>
+            <a href="">education</a>
+            <a href="">project</a>
+            <a href="">contact</a>
+        </div>
+
+    </div>
+    <div class="about-container">
+        <div class="about">
+            <h1>i am <span style="color: green;">uday kumar</span></h1>
+            <h2>i build simple clean websites</h2>
+            <p>i am a web developer student who
+                loves to build a resposive websites</p>
+            <div class="btn-group">
+                <button>
+                    <a href="">view projct</a>
+                </button>
+                <button>
+
+                    <a href="">download</a>
+                </button>
+            </div>
+        </div>
+        <img src="profile.jpeg" width="200" alt="profile_picture">
+    </div>
+
+    <div class="project-container">
+        <h1>Projects</h1>
+        <div class="card-parent">
+            <div class="card">
+                <img src="https://img.magnific.com/free-vector/professional-modern-minimal-resume-cv-template_1435-1922.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="protfolio">
+                <h3>1. Protfolio Websites</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium quas molestiae doloremque ipsa
+                    voluptatibus dolorem. Nemo magni fuga earum iure, hic provident nam. Tempore eligendi perspiciatis
+                    soluta dolorem voluptatum necessitatibus!</p>
+                <button><a href="">View Projects</a></button>
+            </div>
+
+            <div class="card">
+                <img src="https://w3layouts.com/wp-content/uploads/2017/12/student_registration_form_Free13-12-2017_1736833576.jpg"
+                    alt="registration">
+                <h3>2.Student registratiomn form</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos iure molestias placeat culpa
+                    perspiciatis autem et dolore porro dicta eos fugit reprehenderit ex, officiis totam id modi dolor?
+                    Voluptate, cupiditate?</p>
+                <button><a href="">View Projects</a></button>
+            </div>
+            <div class="card">
+                <img src="https://miro.medium.com/1*6Tg6dYBjtl7T_E8yh1-K3Q.png" alt="calculator">
+                <h3>3.Calculator project</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit id nulla, debitis eos recusandae
+                    labore nostrum at quaerat iste amet blanditiis facere placeat natus pariatur exercitationem fugit.
+                    Et, quam maxime.</p>
+                <button><a href="">View Projects</a></button>
+            </div>
+        </div>
+    </div>
+    <div class="education-container">
+        <h1>Education</h1>
+        <table border='1px' style='border-collapse: collapse;'>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Btech</td>
+                <td>VRSEC</td>
+                <td>2026</td>
+                <td>Vijayawada</td>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Narayana</td>
+                <td>2022</td>
+                <td>Vijayawada</td>
+            </tr>
+            <tr>
+                <td>School</td>
+                <td>Sri chaitanya</td>
+                <td>2022</td>
+                <td>Vijayawada</td>
+            </tr>
+        </table>
+    </div>
+    <div class="achivements-contact-container">
+        <div class='achievements-container'>
+            <h1>Achievments</h1>
+            <ul>
+                <li>Fundamentals</li>
+                <li>Problem solving</li>
+                <li>Projects</li>
+                <li>learning</li>
+            </ul>
+        </div>
+        <div class="contact-container">
+            <h1>Contact</h1>
+            <div>
+                <i class="fa-solid fa-envelope"></i>Email: <a href="">udaykumar1@gmail.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-github"></i>Github: <a href="">https://www.github.com</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-globe"></i>Website: <a href="">https://www.placements.codegnan.com</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-location-dot"></i> location: Vijayawada, Ap, India
+            </div>
+        </div>
+
+    </div>
+    
+    <div class="main-container"> 
+    <h1 >What I Do</h1>
+    <div class="box-container">
+        <div class="box">
+            <i class="fa-solid fa-tv"></i>
+            <h1>web design</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+        <div class="box">
+            <i class="fa-solid fa-code"></i>
+            <h1>Development</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+        <div class="box">
+            <i class="fa-solid fa-palette"></i>
+            <h1>UI/UX Design</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+        <div class="box">
+            <i class="fa-solid fa-chart-line"></i>
+            <h1>SEO & Analytics</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+        <div class="box">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <h1>Performance</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+        <div class="box">
+           <i class="fa-solid fa-headset"></i>
+            <h1>Support</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        </div>
+    </div>
+    </div>
+
+
+</body>
+
+</html>
